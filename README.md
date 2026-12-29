@@ -1,10 +1,16 @@
 # atlas-118-gizmo
 
-Ensoniq Fizmo real-time transwave synthesizer emulation in Rust
+**Traveling frames** · Scan keyframes through a modeled 20-bit converter.
+
+![Atlas 118 Traveling frames CLAP editor with Travel, Rate, Offset and Echo controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [zerosize-audio/gizmo](https://github.com/zerosize-audio/gizmo) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Ensoniq Fizmo real-time transwave synthesizer emulation in Rust
 
 ## Download (Linux & macOS CLAP)
 
